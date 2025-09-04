@@ -1,0 +1,11 @@
+darkcomet.exe
+njrat.exe
+blackshades.exe
+poisonivy.exe
+bifrost.exe
+proagent.exe
+xtremerat.exe
+spynet.exe
+cerber.exe
+locky.exe
+wannacry.exe
